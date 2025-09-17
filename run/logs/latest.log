@@ -1,0 +1,130 @@
+[179月2025 05:48:59.270] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher running: args [--launchTarget, forgeclientuserdev, --version, MOD_DEV, --assetIndex, 5, --assetsDir, C:\Users\akake\.gradle\caches\forge_gradle\assets, --gameDir, ., --fml.forgeVersion, 47.4.8, --fml.mcVersion, 1.20.1, --fml.forgeGroup, net.minecraftforge, --fml.mcpVersion, 20230612.114412, --mixin.config, ironia2.mixins.json]
+[179月2025 05:48:59.273] [main/INFO] [cpw.mods.modlauncher.Launcher/MODLAUNCHER]: ModLauncher 10.0.9+10.0.9+main.dcd20f30 starting: java version 17.0.16 by Eclipse Adoptium; OS Windows 11 arch amd64 version 10.0
+[179月2025 05:48:59.371] [main/INFO] [net.minecraftforge.fml.loading.ImmediateWindowHandler/]: Loading ImmediateWindowProvider fmlearlywindow
+[179月2025 05:48:59.420] [main/INFO] [EARLYDISPLAY/]: Trying GL version 4.6
+[179月2025 05:48:59.640] [main/INFO] [EARLYDISPLAY/]: Requested GL version 4.6 got version 4.6
+[179月2025 05:48:59.732] [main/INFO] [mixin/]: SpongePowered MIXIN Subsystem Version=0.8.5 Source=union:/C:/Users/akake/.gradle/caches/modules-2/files-2.1/org.spongepowered/mixin/0.8.5/9d1c0c3a304ae6697ecd477218fa61b850bf57fc/mixin-0.8.5.jar%23128!/ Service=ModLauncher Env=CLIENT
+[179月2025 05:48:59.733] [pool-2-thread-1/INFO] [EARLYDISPLAY/]: GL info: Intel(R) Graphics GL version 4.6.0 - Build 32.0.101.6737, Intel
+[179月2025 05:49:00.068] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\akake\.gradle\caches\modules-2\files-2.1\net.minecraftforge\javafmllanguage\1.20.1-47.4.8\721e2d976494c8275bd81b3404e7dd109b7558c\javafmllanguage-1.20.1-47.4.8.jar is missing mods.toml file
+[179月2025 05:49:00.070] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\akake\.gradle\caches\modules-2\files-2.1\net.minecraftforge\lowcodelanguage\1.20.1-47.4.8\73022064045853db9acea4a61e8c76aad4df52d6\lowcodelanguage-1.20.1-47.4.8.jar is missing mods.toml file
+[179月2025 05:49:00.071] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\akake\.gradle\caches\modules-2\files-2.1\net.minecraftforge\mclanguage\1.20.1-47.4.8\f6f8fcedd2034d8aeb4c696bae232555fbc99bd3\mclanguage-1.20.1-47.4.8.jar is missing mods.toml file
+[179月2025 05:49:00.072] [main/WARN] [net.minecraftforge.fml.loading.moddiscovery.ModFileParser/LOADING]: Mod file C:\Users\akake\.gradle\caches\modules-2\files-2.1\net.minecraftforge\fmlcore\1.20.1-47.4.8\21a451a2c815d519fd534d90eddbd8fd0c44d36e\fmlcore-1.20.1-47.4.8.jar is missing mods.toml file
+[179月2025 05:49:00.456] [main/INFO] [net.minecraftforge.fml.loading.moddiscovery.JarInJarDependencyLocator/]: Found 1 dependencies adding them to mods collection
+[179月2025 05:49:02.340] [main/INFO] [mixin/]: Compatibility level set to JAVA_17
+[179月2025 05:49:02.350] [main/INFO] [cpw.mods.modlauncher.LaunchServiceHandler/MODLAUNCHER]: Launching target 'forgeclientuserdev' with arguments [--version, MOD_DEV, --gameDir, ., --assetsDir, C:\Users\akake\.gradle\caches\forge_gradle\assets, --assetIndex, 5]
+[179月2025 05:49:02.451] [main/WARN] [mixin/]: Reference map 'ironia2.refmap.json' for ironia2.mixins.json could not be read. If this is a development environment you can ignore this message
+[179月2025 05:49:02.660] [main/INFO] [mixin/]: Remapping refMap botania.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.662] [main/INFO] [mixin/]: Remapping refMap botania.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.663] [main/INFO] [mixin/]: Remapping refMap caelus.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.664] [main/INFO] [mixin/]: Remapping refMap curios.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.665] [main/INFO] [mixin/]: Remapping refMap patchouli.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.665] [main/INFO] [mixin/]: Remapping refMap geckolib.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.694] [main/INFO] [mixin/]: Remapping refMap player-animation-lib-minecraft_common-refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:02.696] [main/INFO] [mixin/]: Remapping refMap irons_spellbooks.refmap.json using C:\Mods\Ironia2\build\createSrgToMcp\output.srg
+[179月2025 05:49:07.907] [Datafixer Bootstrap/INFO] [com.mojang.datafixers.DataFixerBuilder/]: 188 Datafixer optimizations took 135 milliseconds
+[179月2025 05:49:09.294] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/akake/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.8_mapped_official_1.20.1/forge-1.20.1-47.4.8_mapped_official_1.20.1.jar%23191!/assets/.mcassetsroot' uses unexpected schema
+[179月2025 05:49:09.294] [Render thread/WARN] [net.minecraft.server.packs.VanillaPackResourcesBuilder/]: Assets URL 'union:/C:/Users/akake/.gradle/caches/forge_gradle/minecraft_user_repo/net/minecraftforge/forge/1.20.1-47.4.8_mapped_official_1.20.1/forge-1.20.1-47.4.8_mapped_official_1.20.1.jar%23191!/data/.mcassetsroot' uses unexpected schema
+[179月2025 05:49:09.327] [Render thread/INFO] [com.mojang.authlib.yggdrasil.YggdrasilAuthenticationService/]: Environment: authHost='https://authserver.mojang.com', accountsHost='https://api.mojang.com', sessionHost='https://sessionserver.mojang.com', servicesHost='https://api.minecraftservices.com', name='PROD'
+[179月2025 05:49:09.341] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Setting user: Dev
+[179月2025 05:49:09.495] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Backend library: LWJGL version 3.3.1 build 7
+[179月2025 05:49:09.859] [modloading-worker-0/INFO] [net.minecraftforge.common.ForgeMod/FORGEMOD]: Forge mod loading, version 47.4.8, for MC 1.20.1 with MCP 20230612.114412
+[179月2025 05:49:09.859] [modloading-worker-0/INFO] [net.minecraftforge.common.MinecraftForge/FORGE]: MinecraftForge v47.4.8 Initialized
+[179月2025 05:49:11.804] [Render thread/INFO] [net.minecraftforge.gametest.ForgeGameTestHooks/]: Enabled Gametest Namespaces: [ironia2]
+[179月2025 05:49:12.172] [Render thread/INFO] [net.minecraft.server.packs.resources.ReloadableResourceManager/]: Reloading ResourceManager: vanilla, mod_resources
+[179月2025 05:49:12.331] [Worker-Main-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File irons_spellbooks:sounds/dead_king/music/drums.ogg does not exist, cannot add it to event irons_spellbooks:entity.dead_king.music.drum_loop
+[179月2025 05:49:12.331] [Worker-Main-2/WARN] [net.minecraft.client.sounds.SoundManager/]: File irons_spellbooks:sounds/dead_king/music/finale.ogg does not exist, cannot add it to event irons_spellbooks:entity.dead_king.music.finale
+[179月2025 05:49:12.504] [Worker-Main-12/INFO] [net.minecraft.client.gui.font.providers.UnihexProvider/]: Found unifont_all_no_pua-15.0.06.hex, loading
+[179月2025 05:49:12.546] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Starting version check at https://files.minecraftforge.net/net/minecraftforge/forge/promotions_slim.json
+[179月2025 05:49:12.666] [Worker-Main-16/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/upgrade_orb_ender: [1, 5, 6, 7]
+[179月2025 05:49:12.668] [Worker-Main-14/WARN] [net.minecraft.client.renderer.texture.SpriteContents/]: Unused frames in sprite irons_spellbooks:item/energized_core_energy: [11]
+[179月2025 05:49:13.129] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'ironia2:mana_bracelet#inventory' referenced from: ironia2:mana_bracelet#inventory: java.io.FileNotFoundException: ironia2:models/item/mana_bracelet.json
+[179月2025 05:49:13.129] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'ironia2:cooldown_ring#inventory' referenced from: ironia2:cooldown_ring#inventory: java.io.FileNotFoundException: ironia2:models/item/cooldown_ring.json
+[179月2025 05:49:13.174] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/truthseeker_gui' referenced from: irons_spellbooks:item/truthseeker_gui: java.io.FileNotFoundException: irons_spellbooks:models/item/truthseeker_gui.json
+[179月2025 05:49:13.175] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/magehunter_gui' referenced from: irons_spellbooks:item/magehunter_gui: java.io.FileNotFoundException: irons_spellbooks:models/item/magehunter_gui.json
+[179月2025 05:49:13.175] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/truthseeker_normal' referenced from: irons_spellbooks:item/truthseeker_normal: java.io.FileNotFoundException: irons_spellbooks:models/item/truthseeker_normal.json
+[179月2025 05:49:13.175] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/magehunter_normal' referenced from: irons_spellbooks:item/magehunter_normal: java.io.FileNotFoundException: irons_spellbooks:models/item/magehunter_normal.json
+[179月2025 05:49:13.175] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/keeper_flamberge_gui' referenced from: irons_spellbooks:item/keeper_flamberge_gui: java.io.FileNotFoundException: irons_spellbooks:models/item/keeper_flamberge_gui.json
+[179月2025 05:49:13.175] [Worker-Main-8/WARN] [net.minecraft.client.resources.model.ModelBakery/]: Unable to load model: 'irons_spellbooks:item/keeper_flamberge_normal' referenced from: irons_spellbooks:item/keeper_flamberge_normal: java.io.FileNotFoundException: irons_spellbooks:models/item/keeper_flamberge_normal.json
+[179月2025 05:49:13.382] [Forge Version Check/INFO] [net.minecraftforge.fml.VersionChecker/]: [forge] Found status: AHEAD Current: 47.4.8 Target: null
+[179月2025 05:49:13.980] [Worker-Main-13/INFO] [io.redspace.ironsspellbooks.IronsSpellbooks/]: Got IMC []
+[179月2025 05:49:15.114] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:item.goat_horn.play
+[179月2025 05:49:15.114] [Render thread/WARN] [net.minecraft.client.sounds.SoundEngine/]: Missing sound for event: minecraft:entity.goat.screaming.horn_break
+[179月2025 05:49:15.142] [Render thread/INFO] [com.mojang.blaze3d.audio.Library/]: OpenAL initialized on device OpenAL Soft on ヘッドホン (2- WF-1000XM3)
+[179月2025 05:49:15.143] [Render thread/INFO] [net.minecraft.client.sounds.SoundEngine/SOUNDS]: Sound engine started
+[179月2025 05:49:15.206] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/blocks.png-atlas
+[179月2025 05:49:15.233] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/signs.png-atlas
+[179月2025 05:49:15.233] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/banner_patterns.png-atlas
+[179月2025 05:49:15.234] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x512x4 minecraft:textures/atlas/shield_patterns.png-atlas
+[179月2025 05:49:15.235] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 1024x1024x4 minecraft:textures/atlas/armor_trims.png-atlas
+[179月2025 05:49:15.240] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x4 minecraft:textures/atlas/chest.png-atlas
+[179月2025 05:49:15.240] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 128x64x4 minecraft:textures/atlas/decorated_pot.png-atlas
+[179月2025 05:49:15.241] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/beds.png-atlas
+[179月2025 05:49:15.241] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x4 minecraft:textures/atlas/shulker_boxes.png-atlas
+[179月2025 05:49:15.416] [Render thread/WARN] [net.minecraft.client.renderer.ShaderInstance/]: Shader rendertype_entity_translucent_emissive could not find sampler named Sampler2 in the specified shader program.
+[179月2025 05:49:15.467] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/particles.png-atlas
+[179月2025 05:49:15.469] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 256x256x0 minecraft:textures/atlas/paintings.png-atlas
+[179月2025 05:49:15.471] [Render thread/INFO] [net.minecraft.client.renderer.texture.TextureAtlas/]: Created: 512x256x0 minecraft:textures/atlas/mob_effects.png-atlas
+[179月2025 05:49:15.473] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader preloaded 301 jsons
+[179月2025 05:49:16.215] [Realms Notification Availability checker #1/INFO] [com.mojang.realmsclient.client.RealmsClient/]: Could not authorize you against Realms server: java.lang.RuntimeException: Failed to parse into SignedJWT: 0
+[179月2025 05:49:48.906] [Render thread/INFO] [net.minecraftforge.registries.GameData/REGISTRIES]: Injecting existing registry data into this CLIENT instance
+[179月2025 05:49:50.589] [Render thread/INFO] [net.minecraft.world.item.crafting.RecipeManager/]: Loaded 17 recipes
+[179月2025 05:49:50.693] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 2156 advancements
+[179月2025 05:49:50.709] [Render thread/INFO] [top.theillusivec4.curios.Curios/]: Loaded 11 curio slots
+[179月2025 05:49:50.719] [Render thread/INFO] [top.theillusivec4.curios.Curios/]: Loaded 1 curio entities
+[179月2025 05:49:50.724] [Render thread/INFO] [botania/]: Loaded 30 Loonium configurations
+[179月2025 05:49:51.059] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Starting integrated minecraft server version 1.20.1
+[179月2025 05:49:51.059] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Generating keypair
+[179月2025 05:49:51.717] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Preparing start region for dimension minecraft:overworld
+[179月2025 05:49:53.174] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：0%
+[179月2025 05:49:53.191] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：0%
+[179月2025 05:49:53.191] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：0%
+[179月2025 05:49:53.249] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：0%
+[179月2025 05:49:53.957] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：0%
+[179月2025 05:49:54.239] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: スポーン地点を準備中：6%
+[179月2025 05:49:54.658] [Server thread/INFO] [net.minecraftforge.server.permission.PermissionAPI/]: Successfully initialized permission handler forge:default_handler
+[179月2025 05:49:54.659] [Server thread/INFO] [patchouli/]: Sending reload packet to clients
+[179月2025 05:49:54.666] [Render thread/INFO] [net.minecraft.server.level.progress.LoggerChunkProgressListener/]: Time elapsed: 2934 ms
+[179月2025 05:49:54.786] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing view distance to 12, from 10
+[179月2025 05:49:54.788] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Changing simulation distance to 12, from 0
+[179月2025 05:49:54.901] [Render thread/WARN] [io.netty.util.internal.SystemPropertyUtil/]: Unable to parse the boolean system property 'java.net.preferIPv6Addresses':system - using the default value: false
+[179月2025 05:49:55.979] [Netty Local Client IO #0/INFO] [net.minecraftforge.network.NetworkHooks/]: Connected to a modded server.
+[179月2025 05:49:56.050] [Server thread/INFO] [net.minecraft.server.players.PlayerList/]: Dev[local:E:d0661cff] logged in with entity id 173 at (-69.16166899994478, 71.0, 139.69886370658753)
+[179月2025 05:49:56.136] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Devがゲームに参加しました
+[179月2025 05:49:57.204] [Render thread/INFO] [net.minecraft.advancements.AdvancementList/]: Loaded 114 advancements
+[179月2025 05:49:57.221] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 601.1 μs
+[179月2025 05:49:57.237] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 647.2 μs
+[179月2025 05:49:57.301] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 205.7 μs
+[179月2025 05:49:57.467] [Render thread/WARN] [patchouli/]: Recipe gardenofglass:root_to_sapling (of type minecraft:crafting) not found
+[179月2025 05:49:57.467] [Render thread/WARN] [patchouli/]: Recipe gardenofglass:root_to_fertilizer (of type minecraft:crafting) not found
+[179月2025 05:49:57.467] [Render thread/WARN] [patchouli/]: Recipe gardenofglass:pebble_to_cobblestone (of type minecraft:crafting) not found
+[179月2025 05:49:57.467] [Render thread/WARN] [botania/]: Template references nonexistent recipe gardenofglass:mana_infusion/sugar_cane of type botania:mana_infusion
+[179月2025 05:49:57.468] [Render thread/WARN] [patchouli/]: Recipe gardenofglass:magma_cream_to_slime_ball (of type minecraft:crafting) not found
+[179月2025 05:49:57.468] [Render thread/WARN] [botania/]: Template references nonexistent recipe gardenofglass:mana_infusion/prismarine_shard of type botania:mana_infusion
+[179月2025 05:49:57.468] [Render thread/WARN] [botania/]: Template references nonexistent recipe gardenofglass:mana_infusion/prismarine_crystals of type botania:mana_infusion
+[179月2025 05:49:57.468] [Render thread/WARN] [patchouli/]: Recipe gardenofglass:end_portal_frame (of type minecraft:crafting) not found
+[179月2025 05:49:57.468] [Render thread/WARN] [botania/]: Template references nonexistent recipe gardenofglass:mana_infusion/heart_of_the_sea of type botania:mana_infusion
+[179月2025 05:49:57.494] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 27.40 μs
+[179月2025 05:49:57.494] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 19.70 μs
+[179月2025 05:49:57.497] [Render thread/INFO] [patchouli/]: BookContentResourceListenerLoader: Files found in 21.60 μs
+[179月2025 05:50:51.037] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[179月2025 05:50:51.042] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[179月2025 05:50:51.050] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[179月2025 05:50:51.050] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[179月2025 05:51:31.037] [Server thread/INFO] [net.minecraft.client.server.IntegratedServer/]: Saving and pausing game...
+[179月2025 05:51:31.039] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[179月2025 05:51:31.045] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[179月2025 05:51:31.045] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[179月2025 05:51:31.840] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Dev lost connection: 切断されました
+[179月2025 05:51:31.840] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Devがゲームを退出しました
+[179月2025 05:51:31.845] [Server thread/INFO] [net.minecraft.server.network.ServerGamePacketListenerImpl/]: Stopping singleplayer server as player logged out
+[179月2025 05:51:31.886] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Stopping server
+[179月2025 05:51:31.886] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving players
+[179月2025 05:51:31.887] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving worlds
+[179月2025 05:51:32.023] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:overworld
+[179月2025 05:51:32.241] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_end
+[179月2025 05:51:32.242] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: Saving chunks for level 'ServerLevel[New World]'/minecraft:the_nether
+[179月2025 05:51:32.254] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (New World): All chunks are saved
+[179月2025 05:51:32.254] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM1): All chunks are saved
+[179月2025 05:51:32.254] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage (DIM-1): All chunks are saved
+[179月2025 05:51:32.254] [Server thread/INFO] [net.minecraft.server.MinecraftServer/]: ThreadedAnvilChunkStorage: All dimensions are saved
+[179月2025 05:51:33.299] [Render thread/INFO] [net.minecraft.client.Minecraft/]: Stopping!

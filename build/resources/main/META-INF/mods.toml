@@ -1,0 +1,58 @@
+modLoader = "javafml"
+# Forge 1.20.1 系の一般的な loader バージョン
+loaderVersion = "[47,)"
+license = "MIT"
+
+[[mods]]
+modId = "ironia2"
+version = "1.0.0"
+displayName = "Ironia2"
+authors = ["akaken"]
+description = '''
+Ironia - Convert Botania mana into Iron's Spells 'n Spellbooks mana.
+Features:
+ - Adds a simple mana bracelet item
+ - Converts Botania mana into Iron's mana while the bracelet is equipped (server-side)
+ - Optional support: Botania, Irons Spells 'n Spellbooks, Curios (when present)
+'''
+
+[[dependencies.ironia2]]
+modId = "forge"
+mandatory = true
+versionRange = "[47,)"
+ordering = "NONE"
+side = "BOTH"
+
+[[dependencies.ironia2]]
+modId = "minecraft"
+mandatory = true
+versionRange = "[1.20.1,1.21)"
+ordering = "NONE"
+side = "BOTH"
+
+# Botania
+[[dependencies.ironia2]]
+modId = "botania"
+mandatory = false
+# 1.20.1に対応したBotaniaのバージョン範囲を設定
+versionRange = "[1.20.1-450,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# Iron's Spells 'n Spellbooks
+[[dependencies.ironia2]]
+modId = "irons_spellbooks"
+mandatory = false
+# 1.20.1に対応したIron's Spells 'n Spellbooksのバージョン範囲を設定
+versionRange = "[1.20.1-3.4.0.9,)"
+ordering = "AFTER"
+side = "BOTH"
+
+# Curios
+[[dependencies.ironia2]]
+modId = "curios"
+mandatory = false
+# 1.20.1に対応したCuriosのバージョン範囲を設定
+versionRange = "[5.4.1,)"
+ordering = "AFTER"
+side = "BOTH"
